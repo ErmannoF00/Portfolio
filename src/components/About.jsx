@@ -28,32 +28,26 @@ const About = () => (
 
       <p className="about-lead">
         My interest in the brain started back in high school, when I became curious
-        about how biological processes and chemical reactions can create such complex mechanisms.<br />
-        During my studies in <strong>Biomedical Engineering</strong>, I realized that what fascinated me most
-        was the possibility of <span className="role-emph">reproducing these processes outside the human body</span>,
-        designing circuits and algorithms that turn biology into technology.
-        This curiosity naturally led me toward the <span className="role-emph">neuromorphic paradigm</span>,
-        where neural activity inspires hardware and software co-design. I am interested in how concepts like
-        spiking computation and mixed-signal architectures can be exploited
-        to create energy-efficient systems.<br />
-        I particularly enjoy tackling problems at the intersection of <em>machine learning</em> and <em> analog</em> and <em>digital electronics</em>, with the goal of making computing
-        architectures closer to how the brain actually works.
-
-        <br /><br />
-
-        Today, I am a <span className="role-emph">Software Engineer Intern at{" "}
-        <a
-          className="inline-link"
-          href="https://www.prophesee.ai/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Prophesee
-        </a></span>, where I work on <strong>event-based vision sensors</strong>.
-        My focus is on building <strong>end-to-end ML pipelines</strong> for sensor characterization,
-        developing <strong>automated bias tuning and KPI prediction tools</strong>, and creating frameworks that allow faster benchmarking and iteration.
-        This role allows me to apply neuromorphic principles in practice, combining sensor physics,
-        embedded electronics, and data-driven modeling to push forward the next generation of vision systems.
+        about how biological processes and chemical reactions can create such complex mechanisms.
+        During my studies in <strong>Biomedical Engineering</strong>, I realised that what fascinated me most
+        was the possibility of reproducing some of these processes outside the human body,
+        designing circuits and algorithms that turn biology into technology.<br />
+        This curiosity naturally led me towards <span className="role-emph">neuromorphic computing</span>
+        {" "}and motivated my transition to electronics. I wanted to understand how to build the systems
+        behind neural interfaces, rather than only analyse their outputs. Since then, my studies and research
+        have brought me to the intersection of machine learning, analogue and digital electronics.<br />
+        What fascinates me about neuromorphic computing is that the relationship works both ways:
+        the brain can inspire the way we design hardware and that same hardware can help us develop
+        better interfaces with the brain. My long-term research goal is to contribute to the next generation
+        of <span className="role-emph">low-power, closed-loop brain–computer interfaces (BCIs)</span>
+        {" "}capable of acquiring biological signals, interpreting them close to the source and responding in real time.<br />
+        Today, I am pursuing my Master's degree in <strong>Electrical Engineering</strong> at{" "}
+        <a className="inline-link" href="https://www.rwth-aachen.de/" target="_blank" rel="noopener noreferrer">
+          RWTH Aachen University
+        </a>{" "}and conducting research at{" "}
+        <a className="inline-link" href="https://www.imec-int.com/en" target="_blank" rel="noopener noreferrer">
+          imec
+        </a>, focusing on the optimisation of large language model inference on neural processing units (NPUs).
       </p>
     </Transition>
   </section>

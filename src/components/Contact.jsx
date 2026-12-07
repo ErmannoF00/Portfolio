@@ -4,8 +4,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import brainImg from "../assets/images/brain.jpg";
 import "../styles/Contact.css";
 
-// CV served from /public/cv/CV.pdf (works locally and on GH Pages)
-const cvPdf = `${process.env.PUBLIC_URL}/CV.pdf`;
+// CV served from /public/cv/Ermanno_Fiorillo_CV.pdf (works locally and on GH Pages)
+const cvPdf = `${process.env.PUBLIC_URL}/Ermanno_Fiorillo_CV.pdf`;
 
 export default function Contact() {
   const [open, setOpen] = useState(false);
@@ -61,7 +61,7 @@ export default function Contact() {
                 <div className="cv-minimal">
                   <div className="cv-file">
                     <span className="file-icon" aria-hidden>📄</span>
-                    <span className="file-name">CV.pdf</span>
+                    <span className="file-name">Ermanno_Fiorillo_CV.pdf</span>
                     <span className="file-size">PDF</span>
                   </div>
 

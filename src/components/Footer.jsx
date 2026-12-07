@@ -3,7 +3,7 @@ import "../styles/Global.css";
 
 const Footer = () => (
   <footer className="footer">
-    <p>Built and designed by Ermanno Fiorillo. All rights reserved ©</p>
+    <p>Designed and developed by Ermanno Fiorillo. © 2026 Ermanno Fiorillo. All rights reserved.</p>
   </footer>
 );
 

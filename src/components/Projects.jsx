@@ -5,30 +5,35 @@ import Transition from "./Transition";
 
 const Projects = () => {
   const projects = {
-    "STT_Deutsch": {
-      desc: "Speech to Text Transcription GUI based on Vosk model.",
-      techStack: "Python, PyQt5",
-      link: "https://github.com/ErmannoF00/STT_Deutsch"
+    "NeuroEdge": {
+      desc: "Causal INT8 neural speech decoder with synchronous parameter memories and transactional calibration; bit-exact RTL verification using recorded neural features.",
+      techStack: "SystemVerilog, Python",
+      link: "https://github.com/ErmannoF00/NeuroEdge"
+    },
+    "FPGA_Mamba": {
+      desc: "Quantised Mamba selective-scan accelerator with shared arithmetic and mixed-precision computation.",
+      techStack: "SystemVerilog, Python",
+      link: "https://github.com/ErmannoF00/FPGA_Mamba"
+    },
+    "SV_MemXBar": {
+      desc: "Memristive crossbar and adaptive spiking-neuron modelling in SystemVerilog.",
+      techStack: "SystemVerilog",
+      link: "https://github.com/ErmannoF00/SV_MemXbar"
+    },
+    "Embedded_SNN": {
+      desc: "EEG classification with adaptive spiking neurons, early-exit inference and a portable C++ runtime.",
+      techStack: "Python, C++",
+      link: "https://github.com/ErmannoF00/Embedded_SNN"
+    },
+    "cKAN": {
+      desc: "C++ inference engine for Kolmogorov–Arnold Networks with memory-aware spline evaluation and Python/C++ numerical verification.",
+      techStack: "C++, Python",
+      link: "https://github.com/ErmannoF00/cKAN"
     },
     "MNN": {
       desc: "Simulation of an 'in-situ' training approach for memristive neural network.",
       techStack: "Python, LTSpice",
       link: "https://github.com/ErmannoF00/MNN"
-    },
-    "SV_MemXBar": {
-      desc: "SystemVerilog implementation of memristor crossbar and AdLIF neuron for neuromorphic applications.",
-      techStack: "SystemVerilog",
-      link: "https://github.com/ErmannoF00/SV_MemXbar"
-    },
-    "i-Cube_IIT": {
-      desc: "Bachelor project based on a GUI that handles data flow from two haptic devices for touch pressure perception and an eye-tracking device.",
-      techStack: "Python, PyQt5",
-      link: "https://github.com/ErmannoF00/i-Cube_IIT"
-    },
-    "Kiki_Web": {
-      desc: "Multifunctional website for my girlfriend: webchat, letterbox, gameroom and still more work to do...",
-      techStack: "JavaScript, CSS, HTML",
-      link: "https://github.com/ErmannoF00/Kiki_Web"
     },
     "Pathologies_Classification": {
       desc: "Machine learning project based on the classification of brain pathologies from real patients dataset.",

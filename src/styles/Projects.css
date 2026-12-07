@@ -99,3 +99,44 @@
   .card-tech { font-size: 13px; }
   .more-projects { font-size: 1rem; padding: 0 1rem; }
 }
+
+/* Centered project rows */
+#projects .projects-grid {
+  --portfolio-project-gap: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: var(--portfolio-project-gap);
+}
+
+#projects .projects-grid > * {
+  flex: 0 0 calc((100% - 2 * var(--portfolio-project-gap)) / 3);
+  max-width: calc((100% - 2 * var(--portfolio-project-gap)) / 3);
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#projects .projects-grid .projects-card {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  #projects .projects-grid > * {
+    flex-basis: calc((100% - var(--portfolio-project-gap)) / 2);
+    max-width: calc((100% - var(--portfolio-project-gap)) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  #projects .projects-grid > * {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+}
+/* End centered project rows */

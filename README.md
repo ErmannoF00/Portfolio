@@ -1,29 +1,34 @@
-# 🌐 Ermanno Fiorillo – Portfolio
+# Ermanno Fiorillo — Personal website
 
-Welcome to my personal portfolio built with **React.js**, where I showcase my academic background, projects, experience, and volunteer work in neuromorphic engineering, biomedical systems, and frontend development.
+[Visit my website](https://ermannof00.github.io/Portfolio/)
 
-## 🧠 Highlights
+My personal website brings together my academic journey,
+research interests, independent projects and the experiences
+that have shaped my interest in technology.
 
-- Responsive, modern UI
-- 3D visualizations and animations
-- Open-source projects
+Built with React, Three.js, p5.js and Material UI.
+Developed and maintained by Ermanno Fiorillo.
 
-## 🔧 Technologies Used
+## Local development
 
-- React 19
-- Three.js / p5.js (custom shaders & interactions)
-- MUI / Emotion CSS
-- GitHub Pages deployment
+Clone the repository, install the dependencies and start
+the development server.
 
-## 🚀 Deployment
+    git clone https://github.com/ErmannoF00/Portfolio.git
+    cd Portfolio
+    npm install
+    npm start
 
-This portfolio is hosted live at:  
-👉 **[https://ermannof00.github.io/Portfolio](https://ermannof00.github.io/Portfolio)**
+## Author
 
-## 🧪 Local Dev
+[Ermanno Fiorillo](https://github.com/ErmannoF00)
 
-```bash
-  npm install
-  npm start
-  ```
+## Copyright
 
+Copyright © 2026 Ermanno Fiorillo. All rights reserved.
+
+Original content, design and source code owned by the
+author are protected by copyright. Third-party components
+remain subject to their respective licences.
+
+See [COPYRIGHT.md](COPYRIGHT.md).

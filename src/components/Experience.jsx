@@ -55,10 +55,20 @@ const useStyles = makeStyles(() => ({
 
 /* ----- DATA (keep exact wording) ----- */
 const EXPERIENCE = {
+  "imec": {
+    jobTitle: "Research Intern @",
+    link: "https://www.imec-int.com/en",
+    duration: "April 2026 – Present",
+    desc: [
+      "Research on efficient large language model inference on neural processing units (NPUs).",
+      "Investigating hardware-level optimisations to improve accelerator utilisation and inference efficiency.",
+      "Further technical details and research results cannot be disclosed due to confidentiality."
+    ],
+  },
   "Prophesee": {
     jobTitle: "Software Engineer Intern @",
     link: "https://www.prophesee.ai/",
-    duration: "September 2025 – Present",
+    duration: "September 2025 – March 2026",
     desc: [
       "Sensors Characterization team.",
       "Built an end-to-end ML pipeline to predict DVS outputs from bias/KPI configurations.",
