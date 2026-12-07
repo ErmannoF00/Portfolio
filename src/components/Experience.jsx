@@ -1,6 +1,5 @@
 import React from "react";
 import { Tabs, Tab, Box, Typography, useMediaQuery, useTheme } from "@mui/material";
-import { makeStyles } from "@mui/styles";
 import Transition from "./Transition";
 import "../styles/Experience.css";
 
@@ -43,15 +42,6 @@ const toRoman = (n) => {
 };
 
 /* MUI styles just for container wiring (most styling lives in CSS) */
-const useStyles = makeStyles(() => ({
-  root: {
-    flexGrow: 1,
-    backgroundColor: "transparent",
-    display: "flex",
-    width: "100%",
-    margin: "0 auto",
-  },
-}));
 
 /* ----- DATA (keep exact wording) ----- */
 const EXPERIENCE = {
@@ -98,7 +88,6 @@ const EXPERIENCE = {
 };
 
 export default function Experience() {
-  const classes = useStyles();
   const theme = useTheme();
   const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
   const [value, setValue] = React.useState(0);
